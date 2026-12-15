@@ -47,7 +47,13 @@
 
 ## 安装
 
-克隆仓库：
+从 npm 安装：
+
+```bash
+pi install npm:pi-quiet-view
+```
+
+或者克隆仓库后作为本地包加载：
 
 ```bash
 git clone https://github.com/x1d0/pi-quiet-view.git
@@ -78,8 +84,8 @@ git clone https://github.com/x1d0/pi-quiet-view.git
 需要 Node >= 22.18.0 和 TypeScript（`tsc`）。类型检查需要 pi 的 `@earendil-works/pi-coding-agent` 类型声明和 `@types/node`。
 
 ```bash
-node --test
-tsc -p tsconfig.json
+npm test
+npm run typecheck
 ```
 
 ## License
