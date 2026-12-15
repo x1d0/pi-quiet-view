@@ -1,0 +1,37 @@
+{
+  "name": "pi-quiet-view",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compact pi transcript: one-line collapsed tool calls and a blank hidden thinking label (pi extension)",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "tui"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "pi": {
+    "extensions": [
+      "./quiet-view.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "x1d0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/x1d0/pi-quiet-view.git"
+  },
+  "homepage": "https://github.com/x1d0/pi-quiet-view#readme",
+  "bugs": {
+    "url": "https://github.com/x1d0/pi-quiet-view/issues"
+  }
+}
